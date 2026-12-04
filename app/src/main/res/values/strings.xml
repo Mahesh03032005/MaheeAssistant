@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MaheeAssistant</string>
+    <string name="accessibility_service_description">Lets Mahee Assistant press Play in YouTube Music when you ask for a song by voice. It only looks at the YouTube Music screen.</string>
+</resources>
